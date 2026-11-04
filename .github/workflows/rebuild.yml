@@ -5,6 +5,7 @@ on:
   push:
     branches:
       - develop
+      - develop-builds
   pull_request:
 
 permissions:
